@@ -1,0 +1,29 @@
+$primary: #3498db;
+
+.navbar {
+  background: $primary;
+  padding: 1rem;
+  color: white;
+
+  .logo {
+    font-weight: bold;
+  }
+
+  .links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2rem;
+
+    a {
+      color: white;
+      margin-right: 1rem;
+      text-decoration: none;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+
+  }
+}
